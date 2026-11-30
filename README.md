@@ -70,9 +70,9 @@ Build a ELT pipeline to transform open datasets from Open Food Facts, with Over 
 
 Preview:
 
-<img width="600" height="385" alt="image" src="https://github.com/user-attachments/assets/f4d9bbdd-7b8a-4fce-b961-af3bf9aa5c33" />
+<img width="600" height="375" alt="image" src="https://github.com/user-attachments/assets/6225340b-ee1d-4161-abd2-7f9ef5bed629" />
 
-<img width="600" height="370" alt="image" src="https://github.com/user-attachments/assets/12b4ee16-060c-47ae-94ff-ed9d278481e0" />
+<img width="600" height="388" alt="image" src="https://github.com/user-attachments/assets/c65a1e32-a8dd-46cc-92a0-da8eee68f9c6" />
 
 [View Project →](https://github.com/YuHsiangHuangSean/Food-Retail-Dashboard-1.git)
 
